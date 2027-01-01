@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/U-Sahil/Leetcode/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/U-Sahil/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/U-Sahil/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/U-Sahil/Leetcode/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/U-Sahil/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/U-Sahil/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/U-Sahil/Leetcode/tree/master/0392-is-subsequence) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/U-Sahil/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/U-Sahil/Leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/U-Sahil/Leetcode/tree/master/0012-integer-to-roman) |
+| [0070-climbing-stairs](https://github.com/U-Sahil/Leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/U-Sahil/Leetcode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -293,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/U-Sahil/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/U-Sahil/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
